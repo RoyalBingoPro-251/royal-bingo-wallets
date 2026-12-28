@@ -1,6 +1,6 @@
 {
-  "schemaVersion": "2.0.0",
-  "appTitle": "ሮያል ቢንጎ ፕሮ 251 (RoyalBingoPro-251)",
+  "schemaVersion": "1.0.0",
+  "appTitle": "ሮያል ቢንጎ ፕሮ (Royal Bingo Pro 500)",
   "adminContact": {
     "phone": "+251 925432016",
     "telegram": "@OneGBEthiopia",
@@ -8,28 +8,12 @@
   },
   "credits": [
     {
-      "userId": "RB-SEK-2843",
+      "userId": "RB-SKT-4829",
       "sequenceNumber": 1,
       "amountTokens": 1000000,
-      "signedKey": "RBPC-2843-1M00-3G76",
-      "issuedAt": "2026-11-08T12:00:00Z",
-      "note": "Initial Welcome Top-Up"
-    },
-    {
-      "userId": "RB-SEK-4568",
-      "sequenceNumber": 1,
-      "amountTokens": 100000,
-      "signedKey": "RBPV-4568-100K-4ND9",
-      "issuedAt": "2026-11-11T13:56:14.472Z",
-      "note": "Issued via Owner Mobile APK Admin Mode"
-    },
-    {
-  "userId": "RB-SEK-6438",
-  "sequenceNumber": 4,
-  "amountTokens": 5000000,
-  "signedKey": "RBPJ-6438-5M00-S5M0",
-  "issuedAt": "2026-12-28T10:34:32.285Z",
-  "note": "Issued via Owner Mobile APK Admin Mode"
-}
+      "signedKey": "RBPC-4829-1M00-WMH0",
+      "issuedAt": "2026-11-06T12:00:00Z",
+      "note": "Initial 1,000,000 Tokens (10,000 ETB) for Sekota Bingo Center"
+    }
   ]
 }
