@@ -6,6 +6,14 @@
     "telegram": "@OneGBEthiopia",
     "paymentAccounts": "CBE: 1000212746367 | Telebirr: 0925432016"
   },
+  {
+  "userId": "RB-SEK-6438",
+  "sequenceNumber": 3,
+  "amountTokens": 5000000,
+  "signedKey": "RBP7-6438-C3UW-5Q6R",
+  "issuedAt": "2026-12-28T10:11:45.533Z",
+  "note": "Issued via Owner Mobile APK Admin Mode"
+},
   "credits": [
     {
   "userId": "RB-SEK-2843",
@@ -21,14 +29,6 @@
   "amountTokens": 100000,
   "signedKey": "RBPV-4568-100K-4ND9",
   "issuedAt": "2026-11-11T13:56:14.472Z",
-  "note": "Issued via Owner Mobile APK Admin Mode"
-},
-    {
-  "userId": "RB-SEK-6438",
-  "sequenceNumber": 2,
-  "amountTokens": 5000000,
-  "signedKey": "RBP3-6438-5M00-R877",
-  "issuedAt": "2026-12-28T09:55:27.241Z",
   "note": "Issued via Owner Mobile APK Admin Mode"
 }
   ]
