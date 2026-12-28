@@ -24,6 +24,14 @@
   "note": "Issued via Owner Mobile APK Admin Mode"
 },
     {
+  "userId": "RB-SEK-2843",
+  "sequenceNumber": 1,
+  "amountTokens": 500000,
+  "signedKey": "RBPF-2843-500K-L3I5",
+  "issuedAt": "2026-12-28T10:15:13.481Z",
+  "note": "Issued via Owner Mobile APK Admin Mode"
+},
+    {
   "userId": "RB-SEK-4568",
   "sequenceNumber": 1,
   "amountTokens": 100000,
