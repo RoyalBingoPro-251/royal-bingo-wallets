@@ -6,37 +6,29 @@
     "telegram": "@OneGBEthiopia",
     "paymentAccounts": "CBE: 1000212746367 | Telebirr: 0925432016"
   },
-  {
-  "userId": "RB-SEK-6438",
-  "sequenceNumber": 3,
-  "amountTokens": 5000000,
-  "signedKey": "RBP7-6438-C3UW-5Q6R",
-  "issuedAt": "2026-12-28T10:11:45.533Z",
-  "note": "Issued via Owner Mobile APK Admin Mode"
-},
   "credits": [
     {
-  "userId": "RB-SEK-2843",
-  "sequenceNumber": 1,
-  "amountTokens": 10000,
-  "signedKey": "RBPF-2843-C00A-NQOQ",
-  "issuedAt": "2026-11-16T07:32:06.982Z",
-  "note": "Issued via Owner Mobile APK Admin Mode"
-},
+      "userId": "RB-SEK-2843",
+      "sequenceNumber": 1,
+      "amountTokens": 1000000,
+      "signedKey": "RBPC-2843-1M00-3G76",
+      "issuedAt": "2026-11-08T12:00:00Z",
+      "note": "Initial Welcome Top-Up"
+    },
     {
-  "userId": "RB-SEK-2843",
-  "sequenceNumber": 1,
-  "amountTokens": 500000,
-  "signedKey": "RBPF-2843-500K-L3I5",
-  "issuedAt": "2026-12-28T10:15:13.481Z",
-  "note": "Issued via Owner Mobile APK Admin Mode"
-},
+      "userId": "RB-SEK-4568",
+      "sequenceNumber": 1,
+      "amountTokens": 100000,
+      "signedKey": "RBPV-4568-100K-4ND9",
+      "issuedAt": "2026-11-11T13:56:14.472Z",
+      "note": "Issued via Owner Mobile APK Admin Mode"
+    },
     {
-  "userId": "RB-SEK-4568",
-  "sequenceNumber": 1,
-  "amountTokens": 100000,
-  "signedKey": "RBPV-4568-100K-4ND9",
-  "issuedAt": "2026-11-11T13:56:14.472Z",
+  "userId": "RB-SEK-6438",
+  "sequenceNumber": 4,
+  "amountTokens": 5000000,
+  "signedKey": "RBPJ-6438-5M00-S5M0",
+  "issuedAt": "2026-12-28T10:34:32.285Z",
   "note": "Issued via Owner Mobile APK Admin Mode"
 }
   ]
